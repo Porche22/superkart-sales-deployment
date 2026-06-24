@@ -1,0 +1,11 @@
+flask
+huggingface_hub
+joblib
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
+seaborn
+streamlit
+xgboost
